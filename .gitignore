@@ -1,0 +1,187 @@
+
+# ==========================================
+# SISTEMA OPERACIONAL
+# ==========================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.nfs*
+
+
+# ==========================================
+# EDITORES E IDEs
+# ==========================================
+
+# Visual Studio Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# NetBeans
+/nbproject/private/
+
+
+# ==========================================
+# JAVASCRIPT / NODE.JS / REACT
+# ==========================================
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Builds
+dist/
+build/
+.next/
+out/
+
+# Cache
+.npm/
+.eslintcache
+.parcel-cache/
+.vite/
+
+# Arquivos de ambiente
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+
+# ==========================================
+# JAVA / MAVEN / SPRING BOOT
+# ==========================================
+
+# Arquivos compilados
+*.class
+
+# Pacotes gerados
+*.jar
+*.war
+*.ear
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+
+# Gradle
+.gradle/
+build/
+
+# Logs
+*.log
+
+# Spring Boot
+application-local.properties
+application-local.yml
+
+
+# ==========================================
+# PYTHON
+# ==========================================
+
+# Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Distribuição
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# Testes e cobertura
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+
+# ==========================================
+# DOCKER
+# ==========================================
+
+# Arquivos locais de ambiente
+.env.docker
+docker-compose.override.yml
+
+
+# ==========================================
+# TESTES AUTOMATIZADOS
+# ==========================================
+
+# Playwright
+playwright-report/
+test-results/
+blob-report/
+
+# Jest
+coverage/
+
+
+# ==========================================
+# SEGURANÇA
+# ==========================================
+
+# Variáveis e segredos
+.env.*
+!.env.example
+
+# Certificados e chaves privadas
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Credenciais locais
+credentials.json
+secrets.json
+
+
+# ==========================================
+# LOGS E ARQUIVOS TEMPORÁRIOS
+# ==========================================
+
+*.log
+logs/
+temp/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.swo

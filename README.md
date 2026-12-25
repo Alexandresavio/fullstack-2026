@@ -43,7 +43,7 @@ A formação parte do zero e percorre toda a trilha de um desenvolvedor full sta
 
 | | |
 |---|---|
-| **Carga** | 6 módulos · 72 aulas |
+| **Carga** | 6 módulos · 71 aulas |
 | **Horário** | 19h às 21h30 (aulas gravadas) |
 | **Projeto final** | Aplicação web completa com React + Spring Boot + banco relacional |
 
@@ -98,22 +98,21 @@ Cada pasta de aula contém, sempre que possível:
 
 ### Módulo 1 — Fundamentos da Computação: Algoritmos e Estrutura de Dados
 
-📁 [`modulo-01-algoritmos-estrutura-de-dados`](./modulo-01-algoritmos-estrutura-de-dados) · 12 aulas
+📁 [`modulo-01-algoritmos-estrutura-de-dados`](./modulo-01-algoritmos-estrutura-de-dados) · 11 aulas
 
 | Aula | Tema | Status |
 |:---:|---|:---:|
 | 01 | Aula Inaugural — Dúvidas e Questões Gerais | ✅ |
 | 02 | Funcionamento dos Computadores | ✅ |
 | 03 | Introdução à Programação: Linguagem ECMAScript/JavaScript | ✅ |
-| 04 | Estruturas de Controle: Condicionais — Parte I | ✅ |
-| 05 | Estruturas de Controle: Condicionais — Parte II | ✅ |
-| 06 | Estruturas de Controle: Laços de Repetição (`for`, `while`, `do...while`) | ✅ |
-| 07 | Revisão Geral + Estruturas de Repetição | ⬜ |
-| 08 | Exercícios de Fixação | ⬜ |
-| 09 | Funções e Objetos | ⬜ |
-| 10 | Objetos — Parte II | ⬜ |
-| 11 | Estruturas de Dados: Listas Encadeadas | ⬜ |
-| 12 | Resolução de Listas de Exercícios | ⬜ |
+| 04 | Estruturas de Controle: Condicionais | ✅ |
+| 05 | Estruturas de Controle: Laços de Repetição (`for`, `while`, `do...while`) | ✅ |
+| 06 | Revisão Geral + Estruturas de Repetição | ⬜ |
+| 07 | Exercícios de Fixação | ⬜ |
+| 08 | Funções e Objetos | ⬜ |
+| 09 | Objetos — Parte II | ⬜ |
+| 10 | Estruturas de Dados: Listas Encadeadas | ⬜ |
+| 11 | Resolução de Listas de Exercícios | ⬜ |
 
 > 📓 Material complementar: NotebookLM — Módulo 01
 
@@ -123,23 +122,23 @@ Cada pasta de aula contém, sempre que possível:
 
 | Aula | Tema | Status |
 |:---:|---|:---:|
-| 13 | Introdução ao Versionamento de Código | ⬜ |
-| 14 | Colaboração em Projetos com Git e GitHub — Parte I | ⬜ |
-| 15 | Colaboração em Projetos com Git e GitHub — Parte II | ⬜ |
-| 16 | Introdução ao Desenvolvimento Web: História, Tecnologias e o Papel do Frontend | ⬜ |
-| 17 | Tabelas e Formulários Básicos (HTML) | ⬜ |
-| 18 | Estilização Avançada com Flexbox | ⬜ |
-| 19 | Revisão Flexbox + Box Model e Posicionamento | ⬜ |
-| 20 | Estilização Avançada com Flexbox na Prática | ⬜ |
-| 21 | Introdução ao Grid Layout — Parte I | ⬜ |
-| 22 | Grid Layout — Parte II | ⬜ |
-| 23 | PRs + Web Components | ⬜ |
-| 24 | Introdução ao JavaScript: Conceitos e Uso no Frontend | ⬜ |
-| 25 | Consumo de APIs Simples com JS | ⬜ |
-| 26 | Correção de Exercícios + Revisão | ⬜ |
-| 27 | Criação de uma Tela de Login — Parte I | ⬜ |
-| 28 | Criação de uma Tela de Login — Parte II | ⬜ |
-| 29 | Introdução a Frameworks CSS e Testes | ⬜ |
+| 12 | Introdução ao Versionamento de Código | ⬜ |
+| 13 | Colaboração em Projetos com Git e GitHub — Parte I | ⬜ |
+| 14 | Colaboração em Projetos com Git e GitHub — Parte II | ⬜ |
+| 15 | Introdução ao Desenvolvimento Web: História, Tecnologias e o Papel do Frontend | ⬜ |
+| 16 | Tabelas e Formulários Básicos (HTML) | ⬜ |
+| 17 | Estilização Avançada com Flexbox | ⬜ |
+| 18 | Revisão Flexbox + Box Model e Posicionamento | ⬜ |
+| 19 | Estilização Avançada com Flexbox na Prática | ⬜ |
+| 20 | Introdução ao Grid Layout — Parte I | ⬜ |
+| 21 | Grid Layout — Parte II | ⬜ |
+| 22 | PRs + Web Components | ⬜ |
+| 23 | Introdução ao JavaScript: Conceitos e Uso no Frontend | ⬜ |
+| 24 | Consumo de APIs Simples com JS | ⬜ |
+| 25 | Correção de Exercícios + Revisão | ⬜ |
+| 26 | Criação de uma Tela de Login — Parte I | ⬜ |
+| 27 | Criação de uma Tela de Login — Parte II | ⬜ |
+| 28 | Introdução a Frameworks CSS e Testes | ⬜ |
 
 > 📓 Material complementar: NotebookLM — Módulo 02
 
@@ -149,17 +148,17 @@ Cada pasta de aula contém, sempre que possível:
 
 | Aula | Tema | Status |
 |:---:|---|:---:|
-| 30 | Introdução ao React e Configuração do Ambiente | ⬜ |
-| 31 | To-do List com React | ⬜ |
-| 32 | Iniciando Projeto React | ⬜ |
-| 33 | Construção do NewsCard + Troubleshooting | ⬜ |
-| 34 | `useEffect` — Pages + Modo Dark/Light | ⬜ |
-| 36 | Axios + `useParams` | ⬜ |
-| 37 | Revisão React | ⬜ |
-| 38 | Contexto + Custom Hook + Rotas Protegidas | ⬜ |
-| 39 | Orientações para Formação de Equipes | ⬜ |
-| 40 | API + Vitest | ⬜ |
-| 41 | Vitest — Parte II + Deploy na Vercel | ⬜ |
+| 29 | Introdução ao React e Configuração do Ambiente | ⬜ |
+| 30 | To-do List com React | ⬜ |
+| 31 | Iniciando Projeto React | ⬜ |
+| 32 | Construção do NewsCard + Troubleshooting | ⬜ |
+| 33 | `useEffect` — Pages + Modo Dark/Light | ⬜ |
+| 34 | Axios + `useParams` | ⬜ |
+| 35 | Revisão React | ⬜ |
+| 36 | Contexto + Custom Hook + Rotas Protegidas | ⬜ |
+| 37 | Orientações para Formação de Equipes | ⬜ |
+| 38 | API + Vitest | ⬜ |
+| 39 | Vitest — Parte II + Deploy na Vercel | ⬜ |
 
 ### Módulo 4 — Fundamentos de Programação em Java e Introdução ao Ecossistema Spring
 
@@ -167,16 +166,16 @@ Cada pasta de aula contém, sempre que possível:
 
 | Aula | Tema | Status |
 |:---:|---|:---:|
-| 42 | Introdução à Linguagem de Programação Java | ⬜ |
-| 43 | Estruturas de Controle e Repetição em Java | ⬜ |
-| 44 | Classes, Objetos, Abstração e Métodos | ⬜ |
-| 45 | Encapsulamento e Interface | ⬜ |
-| 46 | Herança e Polimorfismo | ⬜ |
-| 47 | Sistema de Biblioteca — Parte I | ⬜ |
-| 48 | Sistema de Biblioteca — Parte II | ⬜ |
-| 49 | Revisão OOP | ⬜ |
-| 50 | Sistema de Biblioteca — Parte III | ⬜ |
-| 51 | Introdução a Collections e Streams | ⬜ |
+| 40 | Introdução à Linguagem de Programação Java | ⬜ |
+| 41 | Estruturas de Controle e Repetição em Java | ⬜ |
+| 42 | Classes, Objetos, Abstração e Métodos | ⬜ |
+| 43 | Encapsulamento e Interface | ⬜ |
+| 44 | Herança e Polimorfismo | ⬜ |
+| 45 | Sistema de Biblioteca — Parte I | ⬜ |
+| 46 | Sistema de Biblioteca — Parte II | ⬜ |
+| 47 | Revisão OOP | ⬜ |
+| 48 | Sistema de Biblioteca — Parte III | ⬜ |
+| 49 | Introdução a Collections e Streams | ⬜ |
 
 ### Módulo 5 — Desenvolvimento Backend com Spring Framework e Bancos de Dados Relacionais
 
@@ -184,22 +183,22 @@ Cada pasta de aula contém, sempre que possível:
 
 | Aula | Tema | Status |
 |:---:|---|:---:|
-| 52 | Introdução a Bancos de Dados Relacionais | ⬜ |
-| 53 | SQL Básico: DDL e DML | ⬜ |
-| 54 | Consultas — Parte I | ⬜ |
-| 55 | Consultas — Parte II | ⬜ |
-| 56 | Introdução ao Backend com Spring Framework | ⬜ |
-| 57 | Arquitetura de Projetos Backend (MVC) | ⬜ |
-| 58 | Introdução ao JPA e Hibernate | ⬜ |
-| 59 | Primeira Integração Full Stack | ⬜ |
-| 60 | Introdução à Segurança: JWT e Roles — Parte I | ⬜ |
-| 61 | Introdução à Segurança: JWT e Roles — Parte II | ⬜ |
-| 62 | Introdução à Segurança: JWT e Roles — Parte III | ⬜ |
-| 63 | Integração Login + Cadastro + OAuth | ⬜ |
-| 64 | Implementação do Login Social | ⬜ |
-| 65 | Integração Básica com a Stripe — Parte I | ⬜ |
-| 66 | Finalizando a Integração Básica com a Stripe | ⬜ |
-| 67 | Conceitos sobre Domínio e Hospedagem | ⬜ |
+| 50 | Introdução a Bancos de Dados Relacionais | ⬜ |
+| 51 | SQL Básico: DDL e DML | ⬜ |
+| 52 | Consultas — Parte I | ⬜ |
+| 53 | Consultas — Parte II | ⬜ |
+| 54 | Introdução ao Backend com Spring Framework | ⬜ |
+| 55 | Arquitetura de Projetos Backend (MVC) | ⬜ |
+| 56 | Introdução ao JPA e Hibernate | ⬜ |
+| 57 | Primeira Integração Full Stack | ⬜ |
+| 58 | Introdução à Segurança: JWT e Roles — Parte I | ⬜ |
+| 59 | Introdução à Segurança: JWT e Roles — Parte II | ⬜ |
+| 60 | Introdução à Segurança: JWT e Roles — Parte III | ⬜ |
+| 61 | Integração Login + Cadastro + OAuth | ⬜ |
+| 62 | Implementação do Login Social | ⬜ |
+| 63 | Integração Básica com a Stripe — Parte I | ⬜ |
+| 64 | Finalizando a Integração Básica com a Stripe | ⬜ |
+| 65 | Conceitos sobre Domínio e Hospedagem | ⬜ |
 
 ### Módulo 6 — DevOps Básico e Introdução à Inteligência Artificial com Python
 
@@ -207,12 +206,12 @@ Cada pasta de aula contém, sempre que possível:
 
 | Aula | Tema | Status |
 |:---:|---|:---:|
-| 68 | Introdução ao Docker + Dockerização — Parte I | ⬜ |
-| 69 | Introdução ao Docker + Dockerização — Parte II | ⬜ |
-| 70 | Deploy Backend via Docker | ⬜ |
-| 71 | Introdução à Inteligência Artificial | ⬜ |
-| 72 | Introdução ao SDD (Spec Driven Development) | ⬜ |
-| 73 | Introdução ao Spring AI + Ollama | ⬜ |
+| 66 | Introdução ao Docker + Dockerização — Parte I | ⬜ |
+| 67 | Introdução ao Docker + Dockerização — Parte II | ⬜ |
+| 68 | Deploy Backend via Docker | ⬜ |
+| 69 | Introdução à Inteligência Artificial | ⬜ |
+| 70 | Introdução ao SDD (Spec Driven Development) | ⬜ |
+| 71 | Introdução ao Spring AI + Ollama | ⬜ |
 
 > Legenda: ✅ concluído · 🔄 em andamento · ⬜ pendente
 
